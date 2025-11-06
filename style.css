@@ -1,0 +1,1239 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;600&display=swap');
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    padding: 0px;
+    margin: 0px;
+    font-weight: 300px;
+    font-size: 20px;
+
+
+}
+
+
+
+/* nav content */
+/* *********** */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+    background-color: white;
+
+
+
+
+}
+
+.navdrop_down {
+    position: sticky;
+    top: 0;
+    left: 0;
+    z-index: 20;
+
+}
+
+
+
+.logo img {
+    height: 40px;
+    width: 110px;
+}
+
+/* location */
+
+.location {
+    height: 50px;
+    width: 340px;
+    border: 1px solid pink;
+    display: flex;
+    margin-left: 10px;
+    border-radius: 5px;
+}
+
+.locationlogo img {
+    display: inline;
+}
+
+.location img {
+    height: 20px;
+    width: auto;
+    display: inline;
+    display: flex;
+    align-self: center;
+    margin-top: 7px;
+    margin-left: 10px;
+    margin-right: 7px;
+}
+
+.locationbox {
+    display: flex;
+}
+
+.navlocationbold {
+    font-weight: bold;
+    font-size: 12px;
+    margin-top: 7px;
+
+}
+
+.location p {
+    font-size: 10px;
+    font-weight: 400;
+    display: block;
+}
+
+/* search */
+.search input {
+    height: 50px;
+    width: 550px;
+    border-radius: 5px;
+    background-image: url(https://cdn-icons-png.flaticon.com/128/2811/2811806.png);
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: 32px;
+
+}
+
+.search img {
+    height: 20px;
+}
+
+.symboles {
+    display: flex;
+    font-size: 12px;
+    gap: 18px;
+    margin-left: 20px;
+}
+
+.store img,
+.account img,
+.likey img,
+.cart img {
+    height: 25px;
+    display: flex;
+    justify-self: center;
+}
+
+
+/* drop-down section */
+
+.drop-down {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    background-color: #fff;
+    padding: 15px 0;
+    font-family: 'Poppins', sans-serif;
+    position: relative;
+    z-index: 10;
+    border-bottom: 1px solid #eee;
+}
+
+/* All main buttons and links */
+.drop-down button,
+.drop-down a {
+    font-size: 17px;
+    color: #000;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* Hover color */
+.drop-down button:hover,
+.drop-down a:hover {
+    color: #d63384;
+    /* Giva pink accent */
+}
+
+/* Each dropdown group */
+.d1,
+.d2,
+.d3,
+.d4,
+.d5 {
+    position: relative;
+}
+
+/* Dropdown content boxes (hidden by default) */
+.d1-content,
+.d2-content,
+.d3-content,
+.d4-content,
+.d5-content {
+    display: none;
+    position: absolute;
+    background-color: #fff;
+    min-width: 220px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    padding: 10px 0;
+    top: 100%;
+    left: 0;
+}
+
+/* Links inside dropdown */
+.d1-content a,
+.d2-content a,
+.d3-content a,
+.d4-content a,
+.d5-content a {
+    display: block;
+    padding: 10px 15px;
+    color: #000;
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.3s ease;
+}
+
+.d1-content a:hover,
+.d2-content a:hover,
+.d3-content a:hover,
+.d4-content a:hover,
+.d5-content a:hover {
+    background-color: #f8f8f8;
+}
+
+/* Show dropdown when hovered */
+.d1:hover .d1-content,
+.d2:hover .d2-content,
+.d3:hover .d3-content,
+.d4:hover .d4-content,
+.d5:hover .d5-content {
+    display: block;
+}
+
+/* Simple link styles (Gold / Gift Card) */
+.link1 a,
+.link2 a {
+    color: #000;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.link1 a:hover,
+.link2 a:hover {
+    color: #d63384;
+}
+
+/* Responsive behavior */
+@media (max-width: 900px) {
+    .drop-down {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .d1-content,
+    .d2-content,
+    .d3-content,
+    .d4-content,
+    .d5-content {
+        position: static;
+        box-shadow: none;
+    }
+}
+
+
+/* hero-section */
+.smallcollaction {
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scrollbar-width: none;
+    height: 230px;
+    width: auto;
+}
+
+
+.stx {
+    color: black;
+    height: 50px;
+    width: 200px;
+    text-align: center;
+    font-size: 28px;
+    position: relative;
+}
+
+.sdiv1,
+.sdiv2,
+.sdiv3,
+.sdiv4,
+.sdiv5,
+.sdiv6,
+.sdiv7,
+.sdiv8,
+.sdiv9,
+.sdiv0,
+.sdiv10 {
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+    flex: 0 0 auto;
+}
+
+.smallcollaction img {
+    height: 200px;
+    width: 200px;
+}
+
+.smallcollaction span {
+    display: block;
+    color: rgb(0, 0, 0);
+    font-size: 20px;
+    font-weight: 100;
+    text-align: center;
+}
+
+/* banner section */
+.banner {
+    margin-top: 50px;
+    width: 100vw;
+    height: 55vh;
+    overflow: hidden;
+    position: relative;
+    box-sizing: border-box;
+    z-index: 10;
+}
+
+.bannerimg {
+    display: flex;
+    width: 300%;
+    animation: slide 40s infinite;
+    overflow: hidden;
+    position: relative;
+    z-index: 10;
+}
+
+.bannerimg img {
+    width: 100vw;
+    height: 50vh;
+    object-fit: cover;
+    flex-shrink: 0;
+    transition: all 1s ease-in-out;
+    object-position: center;
+    display: block;
+}
+
+@keyframes slide {
+
+    0%,
+    30% {
+        transform: translate(0);
+    }
+
+    33%,
+    63% {
+        transform: translate(-100vw);
+    }
+
+    66%,
+    96% {
+        transform: translate(-200vw);
+    }
+
+    100% {
+        transform: translate(0);
+    }
+}
+
+.bannerimg:hover {
+    animation-play-state: paused;
+}
+
+/* luxury */
+.title {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+
+}
+
+.luxuryd1,
+.luxuryd2,
+.luxuryd3 {
+    height: 100px;
+    width: 400px;
+
+
+}
+
+.luxuryd1 img,
+.luxuryd2 img,
+.luxuryd3 img {
+    object-fit: contain;
+    height: 350px;
+    width: 500px;
+}
+
+/* jwell-collaction */
+.jwellcollaction {
+    height: 370px;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    width: auto;
+    justify-content: start;
+    gap: 400px;
+    scroll-behavior: smooth;
+    margin-top: 300px;
+
+}
+
+.jwellcollaction::-webkit-scrollbar {
+    display: none;
+}
+
+.jc1,
+.jc2,
+.jc3,
+.jc4,
+.jc5,
+.jc6,
+.jc7,
+.jc8,
+.jc9 {
+    height: 200px;
+    width: 200px;
+    border-radius: 15px;
+    flex: 0 0 auto;
+
+}
+
+.jcsmallimg {
+    display: flex;
+    margin-bottom: 20px;
+    gap: 20px;
+    height: 200px;
+}
+
+.jcsmallimg img {
+    height: 100px;
+    width: 100px;
+    display: flex;
+    justify-self: center;
+}
+
+/* .shop-by-recipient */
+.shop-by-recipient {
+    display: flex;
+    gap: 0;
+    height: fit-content;
+    width: auto;
+
+}
+
+.shop-by-recipient img {
+    display: inline;
+    height: 600px;
+}
+
+.sbanner p {
+    font-weight: 200px;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 50px;
+    position: relative;
+    left: 30px;
+}
+
+.secondslider-banner {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+
+
+}
+
+.secondslider-banner p {
+    font-size: 28px;
+
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    color: #222;
+    position: relative;
+    top: 260px;
+    /* pushes it closer to the bottom banner */
+    left: 30px;
+}
+
+/* shop-by-color */
+.shop-by-color {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+.shop-by-color img {
+    height: 350px;
+}
+
+/* add sction */
+
+.addsection {
+    height: 500px;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.addsection img {
+    height: 500px;
+    width: 80vw;
+    display: flex;
+    justify-self: center;
+    margin-top: 100px;
+}
+
+/* Essentials */
+
+.essentials {
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+
+.essentials img {
+    margin-top: 50px;
+    height: 350px;
+
+}
+
+/* mostgifted */
+
+.largediv {
+    height: 500px;
+}
+
+.mostgifted {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    padding: 20px;
+    margin-top: 40px;
+    scrollbar-width: none;
+    /* Hide scrollbar (Firefox) */
+    height: 430px;
+
+}
+
+/* Hide scrollbar for Chrome, Edge, Safari */
+.mostgifted::-webkit-scrollbar {
+    display: none;
+}
+
+/* --- Each Image Card --- */
+.m1,
+.m2,
+.m3,
+.m4,
+.m5,
+.m6,
+.m7,
+.m8,
+.m9,
+.m10,
+.m11,
+.m12 {
+    flex: 0 0 auto;
+    position: relative;
+    height: 300px;
+    width: 300px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+/* --- Hover Effect --- */
+.m1:hover,
+.m2:hover,
+.m3:hover,
+.m4:hover,
+.m5:hover,
+.m6:hover,
+.m7:hover,
+.m8:hover,
+.m9:hover,
+.m10:hover,
+.m11:hover,
+.m12:hover {
+    transform: scale(1.07);
+    background-size: 110%;
+}
+
+/* price */
+.price-section {
+    display: flex;
+    gap: 300px;
+    margin: 20px;
+
+
+}
+
+.price {
+    font-size: 17px;
+    font-weight: bold;
+    position: relative;
+    bottom: 0px;
+
+}
+
+del {
+    color: #999696;
+    font-size: 15px;
+}
+
+.rate {
+    font-size: 14px;
+    background-color: #e3e2e2;
+    display: inline;
+    position: relative;
+    top: 275px;
+    bottom: 200px;
+}
+
+/*  */
+/* --- Like Button --- */
+.like {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.8);
+    padding: 6px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+
+
+/* m1 style */
+.m1 {
+    background-image: url(https://www.giva.co/cdn/shop/files/R042_1.jpg?v=1712926930&width=493);
+    background-repeat: no-repeat;
+    background-size: contain;
+
+
+}
+
+.m1:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/R042_5.jpg?v=1712926930&width=533);
+
+}
+
+/* m2 style */
+
+.m2 {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD058_1.jpg?v=1711630059&width=493);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m2:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD058_5.jpg?v=1711630059&width=533);
+
+
+}
+
+/* m3style */
+.m3 {
+    background-image: url(https://www.giva.co/cdn/shop/files/ER0621_1_26b9940f-9fd2-44c7-9943-a3437c413ff6.jpg?v=1759233410&width=493);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m3:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/ER0621_5_9c52023d-ae5c-4b75-9cee-0515d564c9b1.jpg?v=1759233410&width=360);
+
+
+}
+
+/* m4 style */
+
+.m4 {
+    background-image: url(https://www.giva.co/cdn/shop/files/R0160_3.jpg?v=1742392486&width=713);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m4:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/R0160_5_62f32184-207d-4160-a697-e2ea38b4ead4.jpg?v=1742392486&width=360);
+
+}
+
+/* m5 style */
+
+.m5 {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD0179_1.jpg?v=1711632098&width=493);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m5:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD0179_5.jpg?v=1711632098&width=360);
+
+
+}
+
+/* m6 style */
+.m6 {
+    background-image: url(https://www.giva.co/cdn/shop/files/BR044_1_1a105106-d1f1-4f52-ad9b-af966e565d87.jpg?v=1706874592&width=493);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m6:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/BR044_5_41f14c54-9548-494b-9d6d-e7eadfc8c55f.jpg?v=1742578392&width=360);
+
+}
+
+/* m7 style */
+.m7 {
+    background-image: url(https://www.giva.co/cdn/shop/files/R0645_1_9f048bb9-aaa6-4b79-8a88-55018d5325b4.jpg?v=1712924355&width=493);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m7:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/R0645_5_5844ec5d-fed4-4ca2-9396-c82bf196b68d.jpg?v=1712924355&width=360);
+
+}
+
+/* m8 style */
+.m8 {
+    background-image: url(https://www.giva.co/cdn/shop/files/AVPD0104_1_42c9e5d1-9650-4fe8-aaa8-cdde3dc2e897.jpg?v=1758796000&width=493);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m8:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/AVPD0104_5_38a22917-d45f-442f-8316-e6f356a46b48.jpg?v=1758796000&width=360);
+
+
+}
+
+/* m9 style */
+.m9 {
+    background-image: url(https://www.giva.co/cdn/shop/files/ER0639_1.jpg?v=1754893832&width=493);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m9:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/ER0639.jpg?v=1754893832&width=360);
+
+}
+
+/* m10 style */
+
+.m10 {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD088_1.jpg?v=1711627828&width=713);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m10:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD088_5.jpg?v=1711627828&width=360);
+
+}
+
+/* m11 style */
+.m11 {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD0479_1.jpg?v=1711627761&width=713);
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+
+.m11:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD0479_5.jpg?v=1711627761&width=360);
+
+}
+
+/* m12 style */
+.m12 {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD0194_1.jpg?v=1758113901&width=713);
+    background-repeat: no-repeat;
+    background-size: contain;
+    height: 300px;
+    width: 300px;
+}
+
+.m12:hover {
+    background-image: url(https://www.giva.co/cdn/shop/files/PD0194_5_467e79a2-7b61-48cc-b185-ca8ebcdf9eac.jpg?v=1758113901&width=360);
+
+}
+
+/* .mtext-content */
+.m1text {
+    height: 800px;
+    width: auto;
+}
+
+.pinkdiv {
+    height: 40px;
+    width: 300px;
+    background: linear-gradient(92.32deg, #ffb9c7 12.41%, #ffe5ea 99.21%);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+
+
+}
+
+.pinkdiv:hover {
+    background-color: #ffb9c7;
+
+}
+
+.pinkdiv p {
+    display: flex;
+    justify-self: center;
+
+}
+
+
+.like img {
+    height: 30px;
+    width: 30px;
+    position: relative;
+    bottom: 300px;
+    left: 110px;
+
+}
+
+.mostlike-name {
+    color: #999696;
+    font-size: 15px;
+}
+
+
+/* view */
+.view {
+    height: 45px;
+    width: 130px;
+    background-color: #ffffff;
+    display: flex;
+    justify-self: center;
+    align-self: center;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border: 1px solid black;
+    border-radius: 5px;
+    font-size: 17px;
+}
+
+.view:hover {
+    background-color: #fbccd5;
+}
+
+.view a {
+    text-decoration: none;
+    color: black;
+}
+
+/* photogallry */
+.photogallary {
+    height: 600px;
+    width: 80vw;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: 70px;
+    left: 150px;
+    gap: 20px;
+
+}
+
+.glam {
+    margin-top: 45px;
+    text-align: center;
+    font-size: 32px;
+}
+
+.fram1 img {
+    display: flex;
+    flex-direction: column;
+    height: 300px;
+    width: 300px;
+
+}
+
+.banner3 {
+    height: 70vh;
+    width: 100%;
+
+}
+
+.banner3 img {
+    height: 500px;
+    width: 90%;
+    display: flex;
+    justify-self: center;
+    margin-top: 120px;
+}
+
+.m1text a {
+    text-decoration: none;
+    color: black;
+}
+
+/* <!-- four-div --> */
+
+
+.four-section {
+    display: flex;
+    justify-content: center;
+}
+
+.fourtext {
+    height: 400px;
+    width: 350px;
+
+}
+
+.four img {
+    height: 350px;
+    width: 350px;
+    display: inline;
+}
+
+.fourtext a {
+    text-decoration: none;
+    color: black;
+}
+
+.rate1 {
+    font-size: 14px;
+    background-color: #e3e2e2;
+    display: inline;
+
+}
+
+.fourtext img {
+    height: 300px;
+    width: 300px;
+}
+
+/*   <!-- delivary banner --> */
+.view1 {
+    display: flex;
+    justify-self: center;
+    border: 1px solid black;
+    height: 30px;
+    width: 120px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    margin-top: 100px;
+    font-size: 17px;
+}
+
+.view1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.view1:hover {
+    background-color: #fceaee;
+}
+
+.dbanner {
+    height: 400px;
+    width: 1000px;
+    margin-top: 50px;
+    margin-left: 100px;
+
+}
+
+.dbanner img {
+    border-radius: 20px;
+    height: 300px;
+    width: 1300px;
+
+}
+
+/* part-banner */
+.banner4 {
+
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+
+}
+
+.row-1,
+.row-2 {
+    display: flex;
+    justify-content: center;
+}
+
+.row-1 img,
+.row-2 img {
+    height: 270px;
+    width: 200px;
+
+}
+
+.row-2 {
+    margin-top: -10px;
+}
+
+.bimg img {
+    height: 270px;
+    width: 620px;
+}
+
+/* banner-5 */
+.banner5 {
+    display: flex;
+    justify-content: center;
+}
+
+.banner5 img {
+    margin-top: 50px;
+    height: 323px;
+    width: 230px;
+}
+
+.b5img img {
+    height: 323px;
+    width: 435px;
+}
+
+/* <!-- review-section --> */
+.review {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.r1,
+.r2,
+.r3 {
+    height: 200px;
+    width: 400px;
+    background-color: #ffE6AE;
+    border-radius: 10px;
+}
+
+.costomname p {
+    display: flex;
+    justify-self: center;
+    font-size: 32px;
+    font-weight: 400px;
+}
+
+.r1 p,
+.r2 p,
+.r3 p {
+    font-size: 27px;
+
+}
+
+.p {
+    font-size: 16px;
+    text-align: center;
+}
+
+.r1 img,
+.r2 img,
+.r3 img {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    display: flex;
+    justify-self: center;
+    margin-top: 20px;
+}
+
+
+/* footer */
+
+.knowmore {
+    background-color: #fbccd5;
+    margin-top: 100px;
+    display: flex;
+    justify-content: center;
+}
+
+.footer {
+    background-color: #ffffff;
+    color: #000;
+    padding: 60px 8%;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border-top: 1px solid #ddd;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-column h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 15px;
+
+}
+
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 8px;
+}
+
+.footer-column ul li a {
+    color: #000;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 17px;
+
+}
+
+.footer-column ul li a:hover {
+    color: #d63384;
+    /* your site’s accent color */
+}
+
+.footer-column p {
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+.footer-subscribe {
+    margin-top: 40px;
+    text-align: center;
+    display: flex;
+    gap: 150px;
+}
+
+.footer-subscribe h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.subscribe-box {
+    display: inline-flex;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.subscribe-box input {
+    padding: 10px 15px;
+    border: none;
+    outline: none;
+    width: 220px;
+    font-size: 14px;
+}
+
+.subscribe-box button {
+    background-color: #fff;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.subscribe-box button:hover {
+    background-color: #f5f5f5;
+}
+
+.footer-social {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.footer-social a {
+    color: #000;
+    margin: 0 10px;
+    font-size: 20px;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-social a:hover {
+    color: #d63384;
+}
+
+/* Responsive footer */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-column {
+        width: 100%;
+    }
+}
+
+/* *********** */
+.scophotos img {
+    height: 30px;
+    width: 30px;
+    margin-left: 10px;
+}
+
+
+.chanalpartener {
+    height: 120px;
+    width: 230px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+}
+
+.chanalpartener img {
+    height: 50px;
+    width: 50px;
+
+}
